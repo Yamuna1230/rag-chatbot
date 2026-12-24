@@ -1,7 +1,7 @@
 pandas>=2.0
 numpy
 sentence-transformers>=3.0
-faiss-cpu>=1.8
+chromadb
 streamlit>=1.35
 groq>=0.18
 requests>=2.31
