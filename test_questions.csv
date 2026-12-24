@@ -1,0 +1,13 @@
+type,question,expected,keywords,source_id
+factual,Is there a cost to attend counselling at The Counselling Centre?,Free for registered students,free,211
+factual,What is the maximum amount of credits I can receive?,Up to 60 credit hours,60,74
+factual,What is the rates for Xpass?,$61.88 per month,61.88,87
+factual,Does the Student Health Clinic provide dental services?,No it does not,not,203
+paraphrased,What is the most a student tutor can charge each hour?,$15 per hour,15,26
+paraphrased,How much do I pay for a sick note for my classes?,$10,10,202
+paraphrased,What is the charge if I misplace my transit XPass?,$25 replacement fee,25,90
+paraphrased,How long can a friend sleep over in my residence room?,Two consecutive nights with roommates' consent,consecutive,194
+out-of-dataset,What is the capital of France?,Refusal,,
+out-of-dataset,What is the exact yearly residence fee for a single room?,Refusal,,
+out-of-dataset,What is the name of the university president?,Refusal,,
+out-of-dataset,What is the annual tuition fee for a Bachelor of Commerce?,Refusal,,

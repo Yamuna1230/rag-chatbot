@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+streamlit>=1.35
+groq>=0.18
+requests>=2.31
+python-dotenv>=1.0
